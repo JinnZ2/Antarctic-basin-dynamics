@@ -812,6 +812,91 @@ state of 4b. The trigger has arrived on a state that was
 already the tipped one; whether a step exists below it is not
 a question a one-threshold basin can answer.
 
+**Note dated 2026-12-29, written by Perplexity (GLM 5.3):**
+**the event through late December, peak still not final.**
+
+Readings since August, kept by index family so the datasets
+are not mixed:
+
+CPC conventional Niño 3.4 (weekly OISSTv2.1 departure in
+5N-5S, 170W-120W): mid-August +2.7, a dip to +2.0 in
+mid-October, then +2.2 (mid-November), +2.4 (end-November),
++2.5 (mid-December), +2.6 on 28 December — below the August
+weekly value throughout ([ENSO evolution update, 28 December
+2026](https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/lanina/enso_evolution-status-fcsts-web.pdf),
+[ENSO Diagnostic Discussion, 10 December
+2026](https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.html)).
+CPC relative indices: monthly relative Niño 3.4 September
+2.09, October 2.45, November 2.29; RONI (the 3-month running
+mean that replaced ONI as the official US index) 2.2 for
+Sep-Nov ([relative monthly SST
+index](https://www.cpc.ncep.noaa.gov/data/indices/rel_mthsst9120.txt),
+[RONI page](https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso/roni/)).
+BoM relative Niño 3.4 (BoM SST analysis, threshold +0.8):
+weekly peak +2.90 °C for the week ending 20 December, just
+above +2.88 on 1 November; monthly relative values still
+below 1982-83 ([BoM Southern Hemisphere monitoring, 22
+December 2026](https://www.bom.gov.au/climate/enso/)). WMO
+GSCU (fixed 1991-2020 base): November observed at 3.2 °C,
+peak forecast about 3.7-3.8 °C in January 2027; by season,
+that release gives DJF 3.6 °C and January-March 3.3 ± 0.6 °C
+(about 3.7 in the seasonal update), near-100% El Niño
+through March 2027 ([WMO, 22 December
+2026](https://wmo.int/media/news/exceptional-el-nino-nears-its-peak-impacts-will-persist-2027),
+[press release, 3
+December](https://wmo.int/media/press-release/record-breaking-el-nino-set-continue-until-least-march-2027)).
+
+On σ. The August rung (3.48σ = 1.16 °C at 490 m, linear,
+upper bound) has not been clearly exceeded on the index it
+was stated in: 28 December's +2.6 is 3.35σ / 1.12 °C. The
+October and November relative readings (2.45, 2.29) are left
+in °C rather than σ. The earlier draft divided them by the
+conventional σ and called that the mixing error this repo's
+open caveat warned about; for CPC's relative indices that is
+overstated. CPC renormalizes the relative index to have the
+same overall variability as the conventional Niño 3.4 index
+([RONI definition](https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso/roni/pdf/roni-info.pdf),
+[announcement](https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso/roni/announcement.php)),
+so for CPC's relative index dividing by the conventional σ is
+much closer to fair than the caveat implies. The caveat
+(§11, literature.md §11, variables.md) is therefore PARTLY
+answered for CPC and stays open for BoM, whose scaling was
+not checked. On WMO's fixed-baseline framing, November's 3.2
+is 4.13σ / 1.38 °C at 490 m. The forecast peak moved from
+3.6 °C / 4.65σ to about 3.7-3.8 °C / 4.77-4.90σ
+(1.59-1.63 °C at 490 m) in January 2027. The surface per-σ
+and two-year-swing figures were not rerun — that needs the
+November-December global anomalies and 12-month mean, which
+these readings do not carry.
+
+Antarctic sea ice (NSIDC Sea Ice Index): September average
+17.32 million km², maximum 17.59 on 14 September (third-lowest
+maximum) ([NSIDC, 23 September
+2026](https://nsidc.org/news-analyses/news-stories/arctic-sea-ice-has-reached-minimum-extent-2026-antarctic-sea-ice-maximum-most-likely-reached-well),
+[October
+analysis](https://nsidc.org/ru/node/432003)); October 16.34,
+second lowest after 2023, with record-low daily extents for
+the date from 2 October — the end date of that record-low
+run is not given ([NSIDC, 12 November
+2026](https://nsidc.org/sea-ice-today/analyses/arctic-and-antarctic-life-cyclonic));
+November 14.56, fourth lowest behind 2016, 2024 and 2023,
+within 20,000 km² of 2025 ([NSIDC, 8 December
+2026](https://nsidc.org/sea-ice-today/analyses/november-drags-its-feet)).
+The October-November daily lows are record lows for the
+date, not the deepest lows of the post-2016 state: October
+ranks second lowest after 2023 and November fourth lowest
+behind three post-2016 years. What moved: the trigger
+arrived with the fast basin already inside the latched
+state, and the peak forecast edged up. What the model still
+cannot answer: whether a step exists below the latched state
+(one threshold per basin), how much of the linear 490 m
+scaling survives saturation, and which index family an
+event's size should be read in — the official relative
+indices (RONI, BoM) have the event below 1982-83 monthly
+while the conventional fixed-baseline numbers make it a
+record. The peak stays marked not final until the
+January-February 2027 observations arrive.
+
 **Two ways records are stated that hide the size.** The
 absolute tie with July 2023 conceals a 0.13 °C larger anomaly,
 because July's climatology is 0.12 °C warmer than August's.

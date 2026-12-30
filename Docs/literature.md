@@ -1252,6 +1252,31 @@ was already the tipped one. Whether a further step exists
 below it is not a question this model can answer: it has one
 threshold per basin.
 
+*Note dated 2026-12-29, written by Perplexity (GLM 5.3): the
+event through late December, peak still not final.* New
+sources: CPC ENSO Diagnostic Discussion of 10 December 2026
+and the 28 December ENSO evolution update (weekly Niño 3.4
++2.6 °C; monthly relative Niño 3.4 Sep 2.09, Oct 2.45, Nov
+2.29; RONI Sep-Nov 2.2), BoM Southern Hemisphere monitoring of
+22 December (relative Niño 3.4 weekly peak +2.90 °C, week
+ending 20 December; monthly below 1982-83), WMO updates of 3
+and 22 December (November 3.2 °C on the fixed 1991-2020 base;
+DJF 3.6, January-March 3.3 ± 0.6; peak about 3.7-3.8 in
+January 2027; near-100% through March), NSIDC Sea Ice Today
+analyses of 23 September, 12 November and 8 December
+(Antarctic September 17.32 million km² with the 14 September
+maximum at 17.59, third lowest; October 16.34, second lowest
+after 2023, record daily lows for the date from 2 October,
+end of that run not given; November 14.56, fourth lowest).
+The full note, the σ treatment (CPC's relative index is
+renormalized to the conventional index's variability, so the
+open caveat on mixing index families is partly answered for
+CPC and stays open for BoM), and the rerun of the August
+rungs live in structure.md §4e. August's 3.48σ has not been
+clearly exceeded on its own index; on WMO's fixed-baseline
+framing November is 4.13σ. The peak is not final until the
+January-February 2027 observations.
+
 *Two things worth recording about how records are stated.*
 The absolute tie with July 2023 understates the anomaly:
 July's 1991-2020 climatology is 0.12 °C warmer than August's,
