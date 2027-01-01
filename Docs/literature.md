@@ -844,6 +844,10 @@ water
 ([*Nature Climate Change*, 2026](https://www.nature.com/articles/s41558-026-02601-4)).
 Neither ingredient acts alone.
 
+NEWER WORK 2026-12-29: Yatsyshin, Lapo, Smith, Strickson, van Zeeland, Hosking & Kutz, "Multiscale Decomposition Reveals Predictable Interannual Variability and Climate Trends in Antarctic Sea Ice Loss" · arXiv:2604.26594v3 · 2026-06-02 · ABSTRACT
+relation: CONTRADICTED-part (reading of the 2016 step) · OBSERVED
+scope: A Dynamic Mode Decomposition of satellite sea-ice concentration reads the 2014-2017 decline and apparent recovery as interacting interannual modes, with a forced climate signal emerging in 2012 and dominating by 2022 — a second reading of the same event this section files as a step to a new state. The latch test was run under both readings in `Sims/latch_two_readings_2026-12-29.py` (M-move, WO-CURRENCY1C): with modes only the excursion reverses; once the forced trend crosses threshold the latch test returns latched under both readings, so the test alone does not discriminate them. What differs is whether the crossing is a one-off trigger or a still-growing forced trend. Both readings stay open; the step wording above is kept as written.
+
 **Implication — this corrects §11.**
 
 §11 reported that a 2026-class event "tips nothing." That
